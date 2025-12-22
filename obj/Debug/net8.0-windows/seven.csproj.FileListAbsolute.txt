@@ -18,3 +18,16 @@ C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\refint\seven.dll
 C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\seven.pdb
 C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\seven.genruntimeconfig.cache
 C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\ref\seven.dll
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\CreatePatientPage.g.cs
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\EditPatientPage.g.cs
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\LoginPage.g.cs
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\MainDoctorPage.g.cs
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\RegisterPage.g.cs
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\AppointmentPage.g.cs
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\AppointmentPage.baml
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\CreatePatientPage.baml
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\EditPatientPage.baml
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\LoginPage.baml
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\MainDoctorPage.baml
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\Pages\RegisterPage.baml
+C:\Users\1\Desktop\rab_Trpo\seven\obj\Debug\net8.0-windows\seven.sourcelink.json

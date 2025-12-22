@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 C:\Users\1\Desktop\rab_Trpo\seven\App.xaml
-11407045341
+71000898083
 
-8-694165549
+151247839948
 1981124507420
-MainWindow.xaml;
+MainWindow.xaml;Pages\AppointmentPage.xaml;Pages\CreatePatientPage.xaml;Pages\EditPatientPage.xaml;Pages\LoginPage.xaml;Pages\MainDoctorPage.xaml;Pages\RegisterPage.xaml;
 
 True
 

@@ -1,0 +1,63 @@
+﻿<Page x:Class="seven.Pages.AppointmentPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:seven.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800" Background="AliceBlue"
+      Title="AppointmentPage">
+    <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+
+        <Border Grid.Column="0" >
+            <StackPanel>
+                <Label Content="История приемов:" />
+
+                <ListView ItemsSource="{Binding CurrentPatient.AppointmentStories}" Height="300">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <Border BorderBrush="Gray" BorderThickness="1" >
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Date}" />
+                                    <TextBlock Text="{Binding Diagnosis}"/>
+                                    <TextBlock Text="{Binding Recomendations}" 
+                                             />
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+            </StackPanel>
+        </Border>
+        <Border Grid.Column="1" >
+                    <StackPanel>
+                <Label Content="Новый прием:" />
+                <Label Content="Пациент:"/>
+                        <TextBlock Text="{Binding PatientInfo}" />
+
+                        <Label Content="Диагноз:"/>
+                        <TextBox x:Name="DiagnosisTextBox" Height="100" 
+                         AcceptsReturn="True" />
+
+                        <Label Content="Рекомендации:"/>
+                        <TextBox x:Name="RecomTextBox" Height="100" 
+                         AcceptsReturn="True" />
+
+                       
+                    <Button Content="Сохранить прием" Click="SaveAppointment_Click" 
+                            />
+                    <Button Content="Изменить информацию" Click="EditInfo_Click" 
+                          />
+                <Button Content="Назад" Click="BackButton_Click" 
+/>
+
+            </StackPanel>
+                </Border>
+            
+    </Grid>
+</Page>
